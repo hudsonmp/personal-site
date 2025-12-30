@@ -13,6 +13,12 @@
     "ucsd": "https://ucsd.edu",
     "khan_academy": "https://www.khanacademy.org",
     "cerebral_valley": "https://cerebralvalley.ai"
+  },
+  "media": {
+    "education_futures_podcast": "https://podcasts.apple.com/us/podcast/education-futures/id1847420474"
+  },
+  "forms": {
+    "cs_education_study": "https://docs.google.com/forms/d/e/1FAIpQLSf8FzeMbbNcw7JX3NnrDYdkr5RoiQfNyguEA0XXOUdAYNQMDw/viewform?usp=sharing&ouid=114376011627046308939"
   }
 }
 
