@@ -139,7 +139,7 @@ export default function Portfolio() {
               rel="noopener noreferrer"
               className="text-primary hover:underline"
             >
-              in here
+              here
             </a>
           </p>
         </div>
