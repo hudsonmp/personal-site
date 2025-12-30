@@ -129,6 +129,39 @@ export default function Portfolio() {
           </div>
         </div>
 
+        {/* Podcast Section */}
+        <div className="mb-6">
+          <p className="text-muted-foreground leading-relaxed">
+            checkout a recent education podcast i was on talking about the role of humans and ai{" "}
+            <a
+              href="https://podcasts.apple.com/us/podcast/education-futures/id1847420474"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline"
+            >
+              here
+            </a>
+          </p>
+        </div>
+
+        {/* Study Recruitment Section */}
+        <div className="mb-8 p-4 border rounded-lg bg-muted/30">
+          <h3 className="text-lg font-semibold mb-2 text-foreground">
+            currently recruiting for computer science education study
+          </h3>
+          <p className="text-muted-foreground">
+            if you're an undergrad at ucsd who's enrolled in or recently taken an intro cs class, you can get a $15 gift card for participating.{" "}
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSf8FzeMbbNcw7JX3NnrDYdkr5RoiQfNyguEA0XXOUdAYNQMDw/viewform?usp=sharing&ouid=114376011627046308939"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-primary hover:underline font-medium"
+            >
+              sign up here
+            </a>
+          </p>
+        </div>
+
         {/* Navigation Pills */}
         <div className="flex flex-wrap gap-2 mb-8">
           {Object.keys(categories).map((category) => (
