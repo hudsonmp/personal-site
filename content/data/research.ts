@@ -20,15 +20,6 @@ export const research: ExperienceItem[] = [
     dates: "2026",
   },
   {
-    id: "iticse-2026",
-    title: "ITiCSE 2026",
-    organization: "ACM ITiCSE",
-    logo: "/images/iticse-logo.png",
-    role: "Submitting",
-    description: "Submitting research to Innovation and Technology in Computer Science Education conference in Madrid, Spain.",
-    dates: "July 13-15, 2026",
-  },
-  {
     id: "icer-2026",
     title: "ICER 2026",
     organization: "ACM ICER",

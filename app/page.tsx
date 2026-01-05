@@ -63,7 +63,7 @@ export default function Portfolio() {
           <div className="flex-1">
             <h1 className="text-4xl md:text-5xl font-bold mb-4 text-foreground">hey, i'm hudson</h1>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              fifteen. research+dual-enrollment @ ucsd. patrick henry high school '28. mentored + funded cs ed research. presenting @ gsdsef.
+              sixteen. research+dual-enrollment @ ucsd. patrick henry high school '27. mentored + funded cs ed research. presenting @ gsdsef.
             </p>
 
             {/* About Section */}
