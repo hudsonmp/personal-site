@@ -6,7 +6,7 @@ export const education: ExperienceItem[] = [
     title: "UC San Diego",
     organization: "UC San Diego",
     logo: "/images/ucsd-logo.png",
-    description: "GPA: tbd\nActivities: Sdx\nSubjects: cogsci, hci, math, cs",
+    description: "GPA: tbd\nActivities: Sdx\nCourses: CSE11, MATH20C, MATH18\nSubjects: cogsci, hci, math, cs",
     dates: "january 2026",
   },
   {

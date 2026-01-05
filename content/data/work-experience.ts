@@ -20,6 +20,15 @@ export const workExperience: ExperienceItem[] = [
     dates: "May 2025 - present",
   },
   {
+    id: "algoverse",
+    title: "Algoverse AI Research Program",
+    organization: "Algoverse",
+    logo: "/images/algoverse-logo.webp",
+    role: "Research Fellow",
+    description: "12-week AI research program with personalized mentorship from world-class AI researchers.",
+    dates: "2026",
+  },
+  {
     id: "high-school-clubs",
     title: "High School Clubs",
     organization: "Patrick Henry High School",
